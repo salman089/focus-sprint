@@ -2,8 +2,6 @@
 
 A strict, distraction-free productivity application built with Laravel and Livewire designed to defeat decision paralysis. 
 
-![Focus Sprint Showcase](link-to-your-main-screenshot-here.jpg)
-
 ## 🧠 The Philosophy
 Traditional to-do lists fail because they overwhelm the user with choices, leading to decision fatigue. Focus Sprint solves this using **UI constraints**. 
 
@@ -11,7 +9,7 @@ Users load their tasks into a queue, but the application only ever reveals **one
 
 ## 🛠️ Tech Stack (TALL)
 * **Framework:** Laravel 13.x (PHP)
-* **Frontend UI:** Livewire 3 / Blade
+* **Frontend UI:** Livewire 4 / Blade
 * **Reactivity & Timer:** Alpine.js
 * **Styling:** Tailwind CSS (Deep Space Glassmorphism Theme)
 * **Database:** SQLite / MySQL
